@@ -27,3 +27,6 @@
 
 .whatsapp{width:52px;height:52px;padding:0;justify-content:center;border-radius:50%}
 .whatsapp-icon{width:28px;height:28px}
+.portfolio-feature{width:100%}
+.portfolio-feature .card{max-width:900px;margin-inline:auto}
+.texora-project{height:220px;background:linear-gradient(135deg,#08162f 0%,#123b86 58%,#1769ff 100%);font-size:clamp(38px,7vw,72px);letter-spacing:8px}
